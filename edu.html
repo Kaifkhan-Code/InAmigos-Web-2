@@ -1,0 +1,107 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EduSpark — Simple Learning Site</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: Arial, sans-serif; background: #f7f3eb; color: #222; line-height: 1.6; }
+    a { color: #b0641c; text-decoration: none; }
+    nav { background: #fff; padding: 16px 24px; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #ddd; position: sticky; top: 0; }
+    .logo { font-weight: bold; letter-spacing: 1px; }
+    .nav-links { display: flex; gap: 14px; font-size: 0.9rem; }
+    .hero { padding: 100px 24px 60px; max-width: 1100px; margin: 0 auto; }
+    .hero h1 { font-size: clamp(2.5rem, 4vw, 4rem); margin-bottom: 18px; }
+    .hero p { max-width: 640px; color: #555; margin-bottom: 24px; }
+    .button { display: inline-block; background: #b0641c; color: #fff; padding: 14px 24px; border-radius: 8px; font-weight: 700; }
+    section { padding: 60px 24px; max-width: 1100px; margin: 0 auto; }
+    .section-title { font-size: 2rem; margin-bottom: 16px; }
+    .cards { display: grid; gap: 18px; margin-top: 32px; }
+    .card { background: #fff; border-radius: 18px; padding: 24px; border: 1px solid #e2d8cd; }
+    .card h3 { margin-bottom: 12px; font-size: 1.2rem; }
+    .card p { color: #555; }
+    .grid-2 { display: grid; gap: 24px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+    .stat { background: #fff; padding: 24px; border-radius: 16px; text-align: center; }
+    .stat strong { display: block; font-size: 2rem; margin-bottom: 10px; color: #b0641c; }
+    footer { padding: 30px 24px; text-align: center; color: #666; }
+    @media (max-width: 720px) { nav { flex-direction: column; align-items: flex-start; gap: 12px; } }
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="logo">EduSpark</div>
+    <div class="nav-links">
+      <a href="#courses">Courses</a>
+      <a href="#features">Features</a>
+      <a href="#about">About</a>
+    </div>
+  </nav>
+
+  <main class="hero">
+    <p style="font-size:0.9rem; color:#b0641c; letter-spacing:0.14em; text-transform:uppercase; margin-bottom:14px;">Online learning made easy</p>
+    <h1>Learn new skills with simple courses.</h1>
+    <p>EduSpark helps learners take classes, track progress, and discover new topics without a confusing site design.</p>
+    <a class="button" href="#courses">See Courses</a>
+  </main>
+
+  <section id="courses">
+    <div class="section-title">Popular courses</div>
+    <div class="grid-2 cards">
+      <div class="card">
+        <h3>Web Design Basics</h3>
+        <p>A clear introduction to HTML, CSS, and building your first web page.</p>
+      </div>
+      <div class="card">
+        <h3>Marketing Essentials</h3>
+        <p>Learn how to create content, plan campaigns, and grow a small brand.</p>
+      </div>
+      <div class="card">
+        <h3>Productivity Skills</h3>
+        <p>Simple habits and tools to stay focused and finish work faster.</p>
+      </div>
+      <div class="card">
+        <h3>Career Growth</h3>
+        <p>Practical advice for building your resume, interviews, and goals.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="section-title">What makes it easy</div>
+    <div class="cards grid-2">
+      <div class="card">
+        <h3>Simple layout</h3>
+        <p>The page is calm, easy to read, and works well on phones and computers.</p>
+      </div>
+      <div class="card">
+        <h3>Clear course sections</h3>
+        <p>Students can find courses, read brief descriptions, and explore the site quickly.</p>
+      </div>
+      <div class="card">
+        <h3>Fast loading</h3>
+        <p>The design uses lightweight code so the site opens quickly everywhere.</p>
+      </div>
+      <div class="card">
+        <h3>Friendly text</h3>
+        <p>The writing is easy to follow and sounds natural, not overly technical.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="section-title">About EduSpark</div>
+    <p>EduSpark is a simple learning landing page built for students and small teams. It shows course choices, features, and a calm look so visitors feel confident while browsing.</p>
+    <div class="grid-2" style="margin-top: 24px;">
+      <div class="stat"><strong>20+</strong> Courses</div>
+      <div class="stat"><strong>500+</strong> Students</div>
+      <div class="stat"><strong>4.8</strong> Rating</div>
+      <div class="stat"><strong>24/7</strong> Support</div>
+    </div>
+  </section>
+
+  <footer>
+    Created with a simple HTML page. To publish it, upload this file to a hosting service like GitHub Pages or Netlify.
+  </footer>
+</body>
+</html>
